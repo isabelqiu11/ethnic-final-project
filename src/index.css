@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+  --font-sans: "Figtree", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-cream: #f6f1e9;
+  --color-sheet: #fbf8f4;
+  --color-ink: #283b49;
+  --color-terra: #b97865;
+  --color-sage: #929c87;
+  --color-sand: #ddd1c3;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: #f6f1e9;
+  background-image: radial-gradient(rgba(40, 59, 73, 0.045) 0.65px, transparent 0.65px);
+  background-size: 4px 4px;
+  color: #283b49;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: left;
+}
+
+::selection {
+  background: #ddd1c3;
+  color: #283b49;
+}
+
+:focus-visible {
+  outline: 2px solid #b97865;
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 80;
+  transform: translateY(-160%);
+  background: #ddd1c3;
+  color: #283b49;
+  padding: 0.5rem 0.8rem;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.rule-draw {
+  transform-origin: left center;
+  animation: draw 0.8s ease both;
+}
+
+.rise {
+  animation: rise 0.55s ease both;
+}
+
+@keyframes draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .rule-draw,
+  .rise {
+    animation: none;
+  }
+}
