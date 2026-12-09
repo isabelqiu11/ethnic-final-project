@@ -1,0 +1,24 @@
+@media (prefers-reduced-motion: no-preference) {
+  .kenya-reveal {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  .kenya-reveal.is-in {
+    animation: rise 0.55s ease both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kenya-progress {
+    transition: none;
+  }
+}
+
+.kenya-nav-scroll {
+  scrollbar-width: none;
+}
+
+.kenya-nav-scroll::-webkit-scrollbar {
+  display: none;
+}
