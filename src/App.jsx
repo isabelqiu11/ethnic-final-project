@@ -9,9 +9,11 @@ import { PrinceGeorges } from './pages/PrinceGeorges'
 import { WorksCited } from './pages/WorksCited'
 import { placeholders } from './site'
 
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '')
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
