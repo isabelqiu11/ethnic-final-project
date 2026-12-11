@@ -8,8 +8,7 @@ export function Footer() {
         <div>
           <p className="font-display text-2xl tracking-tight text-ink">Who Really Pays for AI?</p>
           <p className="mt-2 max-w-md text-sm leading-relaxed text-ink">
-            UC Berkeley Ethnic Studies. Phase 1 is the front of the magazine. Research
-            findings and citations are still empty on purpose.
+            UC Berkeley Ethnic Studies. Phase 1 is the front of the magazine.
           </p>
         </div>
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">

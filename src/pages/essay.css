@@ -1,0 +1,22 @@
+@media (prefers-reduced-motion: no-preference) {
+  .essay-reveal {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  .essay-reveal.is-in {
+    animation: rise 0.55s ease both;
+  }
+}
+
+.essay-nav {
+  scrollbar-width: none;
+}
+
+.essay-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.essay-prose {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,12 @@
+.cite-entry {
+  padding-left: 2.5rem;
+  text-indent: -2.5rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .cite-entry {
+    padding-left: 1.5rem;
+    text-indent: -1.5rem;
+  }
+}

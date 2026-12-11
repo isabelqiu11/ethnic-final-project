@@ -1,10 +1,10 @@
 export const nav = [
   { to: '/', label: 'Home', end: true },
-  { to: '/history', label: 'History' },
-  { to: '/prince-georges', label: 'U.S. Case' },
+  { to: '/colonialism-and-ai', label: 'Colonialism & AI' },
+  { to: '/prince-georges', label: 'U.S. Case Study' },
   { to: '/kenya', label: 'Kenya' },
   { to: '/game', label: 'Game' },
-  { to: '/resources', label: 'Resources' },
+  { to: '/works-cited', label: 'Works Cited & Credits' },
 ]
 
 export const placeholders = [
@@ -42,26 +42,5 @@ export const placeholders = [
     title: 'Take action and sources',
     lede:
       'Source notes, citation slots, and ways to act will be collected here. No research bibliography has been added yet.',
-  },
-]
-
-export const laterPages = [
-  {
-    to: '/history',
-    index: '03',
-    title: 'Historical context',
-    note: 'How these costs got their shape',
-  },
-  {
-    to: '/game',
-    index: '04',
-    title: 'Interactive game',
-    note: 'Practice reading a hidden bill',
-  },
-  {
-    to: '/resources',
-    index: '05',
-    title: 'Take action and sources',
-    note: 'Citations, once the research is in',
   },
 ]
